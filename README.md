@@ -31,7 +31,7 @@
 
 🔗 [Cyber Security 101 — TryHackMe](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-T7ESTOIR9T.pdf)
 🔗 [Pre Security — TryHackMe](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-PJAGPHKNKF.pdf)
-🔗 [Fundamentals in Cybersecurity - Fortinet](https://training.fortinet.com/admin/tool/certificate/index.php) (**Code** : 0001699042IS)
+🔗 [Fundamentals in Cybersecurity - Fortinet](https://training.fortinet.com/pluginfile.php/1/tool_certificate/issues/1782149268/0001699042IS.pdf)
 
 ---
 
